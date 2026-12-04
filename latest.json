@@ -1,0 +1,10 @@
+{
+  "version": "3.37.2",
+  "title": "The purple MAX without your own key, and small changes stay small",
+  "notes": "- The purple MAX now works without a key of your own: sign in, turn MAX on and click it once more. Every account gets a monthly share, and the ring around the MAX button shows how much of it is left. With your own Anthropic key (API keys) it runs on your key, as before\n- Changing a finished picture: give it as your input and ask in your own words, like \"add more reflections on the side\". The purple MAX now changes only that and keeps the rest of your picture (NanoBanana)\n- The picture assistant understands everyday words better: for a small change to a picture it writes a short instruction instead of a whole new prompt",
+  "zip_url": "https://github.com/andreilow/aiportal-releases/releases/download/win-v3.37.2/update_v3.37.2.zip",
+  "sha256": "b1c09337db0ed2024c1e60cfd5576c3f3f46fb53067d1aa8a23aaefb3566bca3",
+  "date": "2026-12-04",
+  "sig": "iMSUiHVshT601CMtc5LP5Rgi954VZayJKgn2ccHLFBEmi5is421KUd8zkHWfdKV2lc+Vf5/7nRgU+XG6gRu5Cw==",
+  "kid": "u1"
+}
