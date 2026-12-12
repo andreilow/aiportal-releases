@@ -1,0 +1,10 @@
+{
+  "version": "3.37.3",
+  "title": "A new way to edit your pictures, and NanoBanana 3 as the standard",
+  "notes": "- Point edit: click on things in your picture and write next to each pin what should change, or drag a pin to move that thing somewhere else. The result comes back at your picture's own size\n- Text: write words straight onto your picture in the font, colour and size you choose, and turn them in place\n- Split layers: turn a picture into separate layers, background included\n- The picture assistant now writes with Claude: on your own Anthropic key (API keys) when you have added one, otherwise on the same monthly share as the purple MAX\n- The new Edit tools show about what a press costs before you make it\n- NanoBanana 3 is now the standard model. Expand runs on it too, up to 8K, and Transparent background asks first: on this PC for free, or NanoBanana 3\n- NanoBanana 3 in the Character studio and AI Influencer, with up to 6 reference pictures\n- A calmer picture page with clearer tabs, and a new deep graphite dark mode\n- EXR files keep full 32-bit colour",
+  "zip_url": "https://github.com/andreilow/aiportal-releases/releases/download/win-v3.37.3/update_v3.37.3.zip",
+  "sha256": "6603c370f1b12bc87778b56829a98a0166a85073c87e0a50ad170062678f5b07",
+  "date": "2026-12-12",
+  "sig": "CBpMeeKRTk7/+bJeGgfeAl+Nek2+UnWMy6qzuT5htsi6aGuj/0vDmn1TRCpBLt/abGtNpC1dtau81aDqvsMlAw==",
+  "kid": "u1"
+}

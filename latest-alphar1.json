@@ -1,0 +1,11 @@
+{
+  "version": "3.37.1",
+  "title": "Tokens, and AlphaR1 updates itself",
+  "notes": "- Your balance and every price now count in tokens, and a top-up shows how many tokens it gives before you pay\n- AlphaR1 updates itself: the update button (top right) finds a new version, downloads it and installs it with a restart\n- Image: ask the assistant for a prompt or a change and it writes it straight into your prompt field, without asking first. \"Put my text back\" on its answer brings your own text back with one click",
+  "zip_url": "https://github.com/andreilow/aiportal-releases/releases/download/alphar1-v3.37.1/update_v3.37.1_alphar1.zip",
+  "sha256": "7ea9b988861dc98ec8e4c8148bf299d4dd89a164d1d2d3e9e567586a72da8bc6",
+  "date": "2026-12-04",
+  "sig": "u5gGYf72qFdnztQhmAclHzbSyxq98Ae4DBgREM0bYu8mhF+BqkYMAkZOPXH9Yuw08UGDK4x/L8rXIcYGpnUoCA==",
+  "kid": "u1",
+  "channel": "alphar1"
+}
