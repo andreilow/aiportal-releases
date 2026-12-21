@@ -1,0 +1,11 @@
+{
+  "version": "3.38.2",
+  "title": "The engine sets itself up everywhere",
+  "notes": "- The engine now sets itself up on every Windows PC. If the setup stopped on yours, start the download again: what is already loaded stays",
+  "zip_url": "https://github.com/andreilow/aiportal-releases/releases/download/win-v3.38.2/update_v3.38.2.zip",
+  "sha256": "a53d3957cd719860f55832c2c9583dbb278dc99bb32d44086c8ceee80a60e3dd",
+  "date": "2026-12-21",
+  "sig": "aNQy2VkgLMQ9s6qlwJSz/UbioDFHx4PRaJDmwbxCUCgljvARZT/VlYGphQcq03zCS3QYCRLBt5i/MLYHZuCPCw==",
+  "kid": "u1",
+  "channel": "private"
+}

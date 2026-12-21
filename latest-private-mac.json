@@ -1,0 +1,17 @@
+{
+  "version": "3.36.23",
+  "title": "A reworked Character studio and a purple MAX",
+  "notes": "- Character studio: describe your character or paste pictures, and the assistant fills the lines. Seedream 5.0 Pro comes first when its key is set\n- A character made from words on Seedream works in video as soon as you approve it. A look made from pictures gets its video pictures in one click (Make video pictures)\n- Hide a sheet card or remove an outfit view you do not need, and go on with the views you approved\n- Faces and heritage stay the same in every view, and full-body views show the whole figure\n- A pasted or dropped photo waits until you press Fill\n- MAX has a new purple mode: it reads what you asked for, here and in the assistant, and keeps the place of your shoot as the camera moves. It replaces the earlier purple mode and needs your Anthropic key under API keys\n- Your characters open as before, and a copy of each is kept",
+  "platform": "mac",
+  "arch": "arm64",
+  "edition": "private",
+  "channel": "private",
+  "min_macos": "14.0",
+  "min_version": "",
+  "zip_url": "https://github.com/andreilow/aiportal-releases/releases/download/mac-v3.36.23/AI_Portal_v3.36.23_PRIVATE_mac_arm64.zip",
+  "sha256": "2411437d4bf72b1bf9458d3f0ff5f23c51f71f043f4feb29e0028d095dfc2bf5",
+  "size": 189032069,
+  "date": "2026-11-28",
+  "sig": "AK3RKhkzT3/pYwKQ8UHfVajXnE7+o4sGv23oDNW2CDtCfnkht7cNdJwfza0Ete8U8StS56MKOhXAmPhiM8FEAw==",
+  "kid": "u1"
+}
